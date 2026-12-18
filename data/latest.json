@@ -7,11 +7,11 @@
     "thumb": "https://img.youtube.com/vi/L21C9FbR1Vw/maxresdefault.jpg"
   },
   "podcast": {
-    "title": "Episode 599 - Sergeant Squirrel",
-    "link": "https://www.hometech.fm/shows/599",
-    "pubDate": "Fri, 04 Dec 2026 12:00:00 +0000",
-    "desc": "On this week&#x27;s show: CES is somehow only a month away, Ubiquiti turns Protect into an alarm system with monitoring, Home Assistant gives Matter more garage-door-and-gate smarts, and Sonoff\u2019s new ",
-    "artwork": "https://cdn.hometech.fm/feed-covers/e5c849f6aa9c6857981e2fe51dafcf117b195d925b3b220c55b103b32c372202.jpg"
+    "title": "Episode 600 - Harmony Has Risen",
+    "link": "https://www.hometech.fm/shows/600",
+    "pubDate": "Fri, 18 Dec 2026 12:00:00 +0000",
+    "desc": "On this week&#x27;s show: Chamberlain writes some truly cursed myQ terms, then speed-runs a rewrite after everyone notices; Home Assistant users get a remote-access update-or-else moment; UniFi keeps ",
+    "artwork": "https://cdn.hometech.fm/feed-covers/31815a16476b62bb4f0e43bf682b6677a94caea0bddf6b28900730796a92f5a3.jpg"
   },
-  "fetchedAt": "2026-12-18T17:15:52.743887+00:00"
+  "fetchedAt": "2026-12-18T21:30:00.849492+00:00"
 }
